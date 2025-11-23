@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧小陈法律咨询助手</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>智慧小陈法律咨询助手</h1>
+            <p>基于讯飞星火API的智能对话系统</p>
+        </header>
+        
+        <main>
+            <div class="chat-container">
+                <div id="chat-history" class="chat-history">
+                    <!-- 聊天历史将在这里显示 -->
+                    <div class="message system-message">
+                        <strong>系统:</strong> 欢迎使用讯飞星火AI助手！请输入您的问题。
+                    </div>
+                </div>
+                
+                <div class="input-area">
+                    <textarea id="user-input" placeholder="请输入您的问题..." rows="3"></textarea>
+                    <button id="send-btn">发送</button>
+                    <button id="clear-btn">清空</button>
+                </div>
+            </div>
+            
+            <div class="api-config">
+                <h3>API配置信息</h3>
+                <div class="config-info">
+                    <p><strong>App ID:</strong> <span id="appId">14de08d9</span></p>
+                    <p><strong>Domain:</strong> <span id="domain">generalv4</span></p>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>讯飞星火API集成示例 | 静态网站</p>
+        </footer>
+    </div>
+    
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
